@@ -3,9 +3,10 @@ de las compras ni ninguna medida de seguridad, es simplemente una prueba/test de
 con nodejs/espress a nivel básico.
 
  
-Tiene **### tres formatos** de presentación **### en función** del tipo de usuario que acceda a la aplicación.
+Tiene **tres formatos** de presentación **en función** del tipo de usuario que acceda a la aplicación.
 Si es un usuario anónimo, que no se ha registrado, solo tiene acceso a ver la lista de productos y el detalle de los mismos sin datos
 de proveedores ni de unidades en stock.
+
 
 
 
@@ -19,6 +20,7 @@ por lo que también se le implementara una acceso a su lista de pedidos realizad
 
 
 
+
 ![image](https://github.com/user-attachments/assets/8d67c58e-b40c-410f-bc88-474f5dd86ca1)
 
 
@@ -28,6 +30,7 @@ Por ultimo el Administrador, puede hacer de todo. Puede dar de alta, baja, modif
 de restricción. Lo único que no puede ver es la contraseña de un usuario, esos si, lo puede eliminar. Además se han incorporado restricciones en la
 creacion de usuarios administradores, solo un admin puede crear a otro admin. su vista de detalle del producto tambien esta ampliada, puesto
 que puede ver el numero de unidades en stock y el proveedor que le suministra el producto.
+************
 
 
 
