@@ -24,7 +24,7 @@ Recordar que lo primero que se tiene quedar de alta es la tabla USERS, después 
 
 **## REGISTROS INICIALES PARA QUE PUEDA FUNCIONAR LA APLICACION**
 
-/ Inserts de la tabla USERS:
+**Inserts de la tabla USERS:**
 
 `INSERT INTO USERS(name,username,password,role,tel,address,zip_code,city,country)`
 `VALUES('Miguel Angel','m18',miguel,'admin','+34667818818','Calle Mur,1','50004','Zaragoza','España');`
@@ -37,7 +37,8 @@ Recordar que lo primero que se tiene quedar de alta es la tabla USERS, después 
 
 `INSERT INTO USERS(name,username,password,role,tel,address,zip_code,city,country)`
 	`VALUES('roberto','roberto',r,'user','+34604642564','Calle Jesus,18','50001','Zaragoza','España');`
-// Inserts tabla SUPPLIERS
+
+**Inserts tabla SUPPLIERS**
 
 `INSERT INTO SUPPLIERS(name,tel,address,zip_code,city,country,website,email)`
 `VALUES('RetroPC','+34607658712','Calle Tar,4','50500','Tarazona','España','retropc.es','retropc@gmail.com');`
@@ -62,7 +63,8 @@ Recordar que lo primero que se tiene quedar de alta es la tabla USERS, después 
 
 `INSERT INTO SUPPLIERS(name,tel,address,zip_code,city,country,website,email)`
 `VALUES('RetroMaC','+3497674767','Calle San Juan Bosco,8','50010','Zaragoza','España','retromac.com','retromaczgz@retromac.com');`
-// Inserts de la tabla Products
+
+**Inserts de la tabla Products**
 
 `INSERT INTO PRODUCTS(product_name,description,sale_price,stock_units,image,release_date,product_status,id_supplier) VALUES('Commodore 64','Micrordenador de 8 bits de los 80, el micrordenado mas vendido en el mundo',180.50,1,'no_image.jpg',`
 `'1982-01-02','Bueno con roces en la entrada de cartuchos',1); INSERT INTO PRODUCTS(product_name,description,sale_price,stock_units,image,release_date,product_status,id_supplier) VALUES('Spectrum','Micrordenador de 8 bits de los 80, con mucho exito en Europa, Britanico',120.80,1,'no_image.jpg',`
