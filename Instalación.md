@@ -9,7 +9,7 @@ En esta primera versión la base de datos hay que alojarla físicamente en el Ba
 
 `retrocomputers.db`
 
-Recomendamos el uso de **DB Browser for SQLite** SQLite para crear y manipular la base de datos. Las tablas de la aplicación tienen que 
+Recomendamos el uso de **DB Browser for SQLite** para crear y manipular la base de datos. Las tablas de la aplicación tienen que 
 tener esta estructura en SQLite, una vez copiadas se va a la pestaña EjecutarSQL y se ejecuta para generar las tablas.
 
 **## CREACION DE LAS TABLAS **
@@ -64,7 +64,7 @@ Recordar que lo primero que se tiene quedar de alta es la tabla USERS, después 
 `INSERT INTO SUPPLIERS(name,tel,address,zip_code,city,country,website,email)`
 `VALUES('RetroMaC','+3497674767','Calle San Juan Bosco,8','50010','Zaragoza','España','retromac.com','retromaczgz@retromac.com');`
 
-**Inserts de la tabla Products**
+**Inserts de la tabla PRODUCTS**
 
 `INSERT INTO PRODUCTS(product_name,description,sale_price,stock_units,image,release_date,product_status,id_supplier) VALUES('Commodore 64','Micrordenador de 8 bits de los 80, el micrordenado mas vendido en el mundo',180.50,1,'no_image.jpg',`
 `'1982-01-02','Bueno con roces en la entrada de cartuchos',1); INSERT INTO PRODUCTS(product_name,description,sale_price,stock_units,image,release_date,product_status,id_supplier) VALUES('Spectrum','Micrordenador de 8 bits de los 80, con mucho exito en Europa, Britanico',120.80,1,'no_image.jpg',`
